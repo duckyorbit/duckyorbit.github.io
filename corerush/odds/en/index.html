@@ -20,81 +20,89 @@
   th { background:rgba(127,127,127,.08); }
   hr { border:0; border-top:2px solid var(--line); margin:56px 0 0; }
   p:lang(ja), li:lang(ja), th:lang(ja), td:lang(ja) { word-break:normal; line-break:strict; }
+  tr.grp th { background:rgba(127,127,127,.16); }
+  td:not(:first-child) { white-space:nowrap; text-align:right; }
+  th:not(:first-child) { text-align:right; }
+  tr.grp th { text-align:left; white-space:normal; }
 </style>
 </head>
 <body><main>
 <h1>Core Rush Card Draw Odds</h1>
-<p class="meta">As of December 2, 2026 · Same table as Shop → Draw → "Card odds" in the game.</p>
+<p class="meta">As of December 2, 2026 · You can also view these odds in the game under Shop → Draw → "Odds ›".</p>
 <div class="lang"><a href="../">한국어</a><a href="../en/">English</a><a href="../ja/">日本語</a></div>
-<p>Card draws use Gems, an in-game currency that can be bought with in-app purchases. Each draw first picks a rarity by the rates below, then one card of that rarity with equal chance.</p>
+<p>Card draws use Gems, an in-game currency that can be bought with in-app purchases. Each draw first determines the rarity using the odds for that draw. Within that rarity, every card is equally likely.</p>
 <h2>Guarantees</h2>
 <ul>
-<li>Every 10th draw guarantees one Epic or better card (all draws count toward this). The odds for that draw are in the "Guaranteed draw" column.</li>
-<li>Draw 100 guarantees a Legendary. The count continues even if you get a Legendary earlier, and starts over after the guarantee.</li>
-<li>The free daily draw uses the same odds.</li>
+<li>From draw 10 to draw 90, every 10th draw guarantees one Epic or better card. See the "Every 10th draw" column.</li>
+<li>Draw 100 guarantees a Legendary card (see the "Draw 100" column). The count then starts over. Getting a Legendary earlier does not reset it.</li>
+<li>The free daily draw counts toward both guarantees and uses the odds for its draw number.</li>
 </ul>
 <h2>Odds by card</h2>
 <table>
-<tr><th>Rarity</th><th>Card</th><th>Per draw</th><th>Guaranteed draw</th></tr>
-<tr><td rowspan="8">Legendary<br><b>1.5%</b> · 8 cards</td><td>Singularity Engine</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>Golden Meteor Shower</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>Orbital Strike</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>Supernova Chain</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>Falcon Airstrike</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>Rod of God</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>Raven Heavy Bomb</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>Ouroboros Core</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td rowspan="16">Epic<br><b>8.5%</b> · 16 cards</td><td>Overdrive</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Chain Shatter</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Overkill Recycler</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Cannon Barrage</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Scatter Spread</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Missile Salvo</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Spectral Laser</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Overcharged Railgun</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Chain Amplifier</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Squadron Reinforcement</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Event Horizon</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Orbital Laser</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Viper Strafe</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Mining Harvest</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Causality Inverter</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>Inertial Warhead</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td rowspan="16">Rare<br><b>30%</b> · 16 cards</td><td>Weakpoint Analyzer</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Finishing Shot</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Critical Reactor</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Combat Supercharger</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Ore Capacitor</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Fracture Propagator</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Shrapnel Charge</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Boost Charger</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Emergency Bulkhead</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Critical Burst Round</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Homing Field</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Splitting Warhead</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Boost Overdrive</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>First Strike Amplifier</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Escort</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>Time Warp</td><td>1.875%</td><td>0%</td></tr>
-<tr><td rowspan="20">Common<br><b>60%</b> · 20 cards</td><td>Firepower Amplifier</td><td>3%</td><td>0%</td></tr>
-<tr><td>High-Speed Actuator</td><td>3%</td><td>0%</td></tr>
-<tr><td>Precision Scope</td><td>3%</td><td>0%</td></tr>
-<tr><td>Critical Amplifier</td><td>3%</td><td>0%</td></tr>
-<tr><td>Extended Hull</td><td>3%</td><td>0%</td></tr>
-<tr><td>Vector Thruster</td><td>3%</td><td>0%</td></tr>
-<tr><td>Auxiliary Fuel Tank</td><td>3%</td><td>0%</td></tr>
-<tr><td>Wide-Area Magnet</td><td>3%</td><td>0%</td></tr>
-<tr><td>Ore Refiner</td><td>3%</td><td>0%</td></tr>
-<tr><td>Shatter Warhead</td><td>3%</td><td>0%</td></tr>
-<tr><td>Anti-Ship Warhead</td><td>3%</td><td>0%</td></tr>
-<tr><td>Salvage Rig</td><td>3%</td><td>0%</td></tr>
-<tr><td>Regenerative Armor</td><td>3%</td><td>0%</td></tr>
-<tr><td>Range Extender</td><td>3%</td><td>0%</td></tr>
-<tr><td>Shock Absorber</td><td>3%</td><td>0%</td></tr>
-<tr><td>Fuel Economizer</td><td>3%</td><td>0%</td></tr>
-<tr><td>Projectile Accelerator</td><td>3%</td><td>0%</td></tr>
-<tr><td>Elite Hunter Warhead</td><td>3%</td><td>0%</td></tr>
-<tr><td>Collection Accelerator</td><td>3%</td><td>0%</td></tr>
-<tr><td>Boost Extender</td><td>3%</td><td>0%</td></tr>
+<tr><th>Card</th><th>Standard draw</th><th>Every 10th draw (except 100th)</th><th>Draw 100</th></tr>
+<tr class="grp"><th colspan="4">Legendary · 1.5% (standard draw) · 8 cards</th></tr>
+<tr><td>Singularity Engine</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>Golden Meteor Shower</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>Orbital Strike</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>Supernova Chain</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>Falcon Airstrike</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>Rod of God</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>Raven Heavy Bomb</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>Ouroboros Core</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr class="grp"><th colspan="4">Epic · 8.5% (standard draw) · 16 cards</th></tr>
+<tr><td>Overdrive</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Chain Shatter</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Overkill Recycler</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Cannon Barrage</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Scatter Spread</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Missile Salvo</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Spectral Laser</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Overcharged Railgun</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Chain Amplifier</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Squadron Reinforcement</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Event Horizon</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Orbital Laser</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Viper Strafe</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Mining Harvest</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Causality Inverter</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>Inertial Warhead</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr class="grp"><th colspan="4">Rare · 30% (standard draw) · 16 cards</th></tr>
+<tr><td>Weakpoint Analyzer</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Finishing Shot</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Critical Reactor</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Combat Supercharger</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Ore Capacitor</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Fracture Propagator</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Shrapnel Charge</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Boost Charger</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Emergency Bulkhead</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Critical Burst Round</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Homing Field</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Splitting Warhead</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Boost Overdrive</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>First Strike Amplifier</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Escort</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Time Warp</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr class="grp"><th colspan="4">Common · 60% (standard draw) · 20 cards</th></tr>
+<tr><td>Firepower Amplifier</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>High-Speed Actuator</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Precision Scope</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Critical Amplifier</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Extended Hull</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Vector Thruster</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Auxiliary Fuel Tank</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Wide-Area Magnet</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Ore Refiner</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Shatter Warhead</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Anti-Ship Warhead</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Salvage Rig</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Regenerative Armor</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Range Extender</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Shock Absorber</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Fuel Economizer</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Projectile Accelerator</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Elite Hunter Warhead</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Collection Accelerator</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Boost Extender</td><td>3%</td><td>0%</td><td>0%</td></tr>
 </table>
 </main></body></html>

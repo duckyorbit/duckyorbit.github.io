@@ -20,81 +20,89 @@
   th { background:rgba(127,127,127,.08); }
   hr { border:0; border-top:2px solid var(--line); margin:56px 0 0; }
   p:lang(ja), li:lang(ja), th:lang(ja), td:lang(ja) { word-break:normal; line-break:strict; }
+  tr.grp th { background:rgba(127,127,127,.16); }
+  td:not(:first-child) { white-space:nowrap; text-align:right; }
+  th:not(:first-child) { text-align:right; }
+  tr.grp th { text-align:left; white-space:normal; }
 </style>
 </head>
 <body><main>
 <h1>코어 러시 카드 뽑기 확률</h1>
-<p class="meta">기준일: 2026년 12월 2일 · 게임 안 상점 → 뽑기 → "카드별 확률"과 같은 표입니다.</p>
+<p class="meta">기준일: 2026년 12월 2일 · 게임 안에서는 상점 → 뽑기 → "카드별 확률 ›"에서도 볼 수 있습니다.</p>
 <div class="lang"><a href="./">한국어</a><a href="./en/">English</a><a href="./ja/">日本語</a></div>
-<p>카드 뽑기는 게임 재화인 다이아로 하며, 다이아는 인앱 결제로 살 수 있습니다. 뽑기 1회마다 아래 등급 확률로 등급을 정하고, 그 등급의 카드 중 하나가 같은 확률로 나옵니다.</p>
+<p>카드 뽑기는 게임 재화인 다이아로 하며, 다이아는 인앱 결제로 살 수 있습니다. 뽑기마다 그 회차의 확률로 등급이 정해지고, 같은 등급 안에서는 모든 카드가 같은 확률로 나옵니다.</p>
 <h2>확정 규칙</h2>
 <ul>
-<li>뽑기 10회째마다 영웅 이상 1장 확정 (모든 뽑기를 이어서 셈). 그 회차의 확률은 아래 표 "확정 회차" 열입니다.</li>
-<li>100회째 뽑기는 전설 확정. 중간에 전설이 나와도 횟수는 이어지고, 확정 뒤 다시 처음부터 셉니다.</li>
-<li>하루 1회 무료 뽑기도 같은 확률입니다.</li>
+<li>10회째부터 90회째까지 10회마다 영웅 이상 1장 확정. 그 회차의 확률은 표의 "10회마다 확정" 열입니다.</li>
+<li>100회째는 전설 확정(표의 "100회째" 열). 그 뒤 횟수는 처음부터 다시 셉니다. 중간에 전설이 나와도 횟수는 이어집니다.</li>
+<li>하루 1회 무료 뽑기도 횟수에 들어가며, 그 회차에 맞는 확률이 적용됩니다.</li>
 </ul>
 <h2>카드별 확률</h2>
 <table>
-<tr><th>등급</th><th>카드</th><th>뽑기 1회</th><th>확정 회차</th></tr>
-<tr><td rowspan="8">전설<br><b>1.5%</b> · 8장</td><td>특이점 엔진</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>황금 운석우</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>궤도 폭격</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>초신성 연쇄</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>팔콘 공중타격</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>신의 지팡이</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>레이븐 중폭탄</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td>우로보로스 코어</td><td>0.1875%</td><td>0.1875%</td></tr>
-<tr><td rowspan="16">영웅<br><b>8.5%</b> · 16장</td><td>오버드라이브</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>연쇄 파쇄</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>과잉 화력 회수기</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>기관포 난사</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>산탄 확장</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>미사일 일제 사격</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>분광 레이저</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>과충전 레일건</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>연쇄 증폭</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>함재기 증편</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>사건의 지평선</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>궤도 레이저</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>바이퍼 기총소사</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>채굴 수확</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>인과 역전 장치</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td>관성 탄두</td><td>0.5312%</td><td>6.1562%</td></tr>
-<tr><td rowspan="16">희귀<br><b>30%</b> · 16장</td><td>약점 분석기</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>마무리 사격</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>치명 반응로</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>전투 과급기</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>광물 축전기</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>균열 전파기</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>파편 폭약</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>가속 충전기</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>비상 격벽</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>치명 파열탄</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>유도 자기장</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>분열 탄두</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>가속 과급</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>첫 타 증폭기</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>호위기</td><td>1.875%</td><td>0%</td></tr>
-<tr><td>시간 왜곡</td><td>1.875%</td><td>0%</td></tr>
-<tr><td rowspan="20">일반<br><b>60%</b> · 20장</td><td>화력 증폭기</td><td>3%</td><td>0%</td></tr>
-<tr><td>고속 작동기</td><td>3%</td><td>0%</td></tr>
-<tr><td>정밀 조준기</td><td>3%</td><td>0%</td></tr>
-<tr><td>치명 증폭기</td><td>3%</td><td>0%</td></tr>
-<tr><td>확장 선체</td><td>3%</td><td>0%</td></tr>
-<tr><td>벡터 추진기</td><td>3%</td><td>0%</td></tr>
-<tr><td>보조 연료통</td><td>3%</td><td>0%</td></tr>
-<tr><td>광역 자석</td><td>3%</td><td>0%</td></tr>
-<tr><td>광석 정제기</td><td>3%</td><td>0%</td></tr>
-<tr><td>파쇄 탄두</td><td>3%</td><td>0%</td></tr>
-<tr><td>대함 탄두</td><td>3%</td><td>0%</td></tr>
-<tr><td>잔해 정비기</td><td>3%</td><td>0%</td></tr>
-<tr><td>재생 장갑</td><td>3%</td><td>0%</td></tr>
-<tr><td>사거리 확장기</td><td>3%</td><td>0%</td></tr>
-<tr><td>충격 흡수판</td><td>3%</td><td>0%</td></tr>
-<tr><td>연료 효율기</td><td>3%</td><td>0%</td></tr>
-<tr><td>탄속 가속기</td><td>3%</td><td>0%</td></tr>
-<tr><td>정예 사냥 탄두</td><td>3%</td><td>0%</td></tr>
-<tr><td>회수 가속기</td><td>3%</td><td>0%</td></tr>
-<tr><td>가속 연장기</td><td>3%</td><td>0%</td></tr>
+<tr><th>카드</th><th>보통 회차</th><th>10회마다 확정 (100회째 제외)</th><th>100회째</th></tr>
+<tr class="grp"><th colspan="4">전설 · 1.5% (보통 회차) · 8종</th></tr>
+<tr><td>특이점 엔진</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>황금 운석우</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>궤도 폭격</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>초신성 연쇄</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>팔콘 공중타격</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>신의 지팡이</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>레이븐 중폭탄</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr><td>우로보로스 코어</td><td>0.1875%</td><td>0.1875%</td><td>12.5%</td></tr>
+<tr class="grp"><th colspan="4">영웅 · 8.5% (보통 회차) · 16종</th></tr>
+<tr><td>오버드라이브</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>연쇄 파쇄</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>과잉 화력 회수기</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>기관포 난사</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>산탄 확장</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>미사일 일제 사격</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>분광 레이저</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>과충전 레일건</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>연쇄 증폭</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>함재기 증편</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>사건의 지평선</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>궤도 레이저</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>바이퍼 기총소사</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>채굴 수확</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>인과 역전 장치</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr><td>관성 탄두</td><td>0.53125%</td><td>6.15625%</td><td>0%</td></tr>
+<tr class="grp"><th colspan="4">희귀 · 30% (보통 회차) · 16종</th></tr>
+<tr><td>약점 분석기</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>마무리 사격</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>치명 반응로</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>전투 과급기</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>광물 축전기</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>균열 전파기</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>파편 폭약</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>가속 충전기</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>비상 격벽</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>치명 파열탄</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>유도 자기장</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>분열 탄두</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>가속 과급</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>첫 타 증폭기</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>호위기</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr><td>시간 왜곡</td><td>1.875%</td><td>0%</td><td>0%</td></tr>
+<tr class="grp"><th colspan="4">일반 · 60% (보통 회차) · 20종</th></tr>
+<tr><td>화력 증폭기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>고속 작동기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>정밀 조준기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>치명 증폭기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>확장 선체</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>벡터 추진기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>보조 연료통</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>광역 자석</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>광석 정제기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>파쇄 탄두</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>대함 탄두</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>잔해 정비기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>재생 장갑</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>사거리 확장기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>충격 흡수판</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>연료 효율기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>탄속 가속기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>정예 사냥 탄두</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>회수 가속기</td><td>3%</td><td>0%</td><td>0%</td></tr>
+<tr><td>가속 연장기</td><td>3%</td><td>0%</td><td>0%</td></tr>
 </table>
 </main></body></html>
